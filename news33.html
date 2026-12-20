@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Economist｜2026-12-19｜聖誕雙刊文章目錄中英對照</title>
+<style>
+    :root {
+      color-scheme: light;
+      --page-bg: #FFF8F0;
+      --ink: #28160F;
+      --muted: #72584D;
+      --paper: rgba(255,255,255,.86);
+      --shadow: 0 12px 34px rgba(91, 53, 33, .11);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(244,183,167,.35), transparent 30%),
+        radial-gradient(circle at 90% 8%, rgba(201,182,228,.28), transparent 28%),
+        linear-gradient(180deg, #FFF8F0 0%, #FFFDF9 45%, #FFF4E8 100%);
+      color: var(--ink);
+      font-family: "BIZ UDPGothic", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.7;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 52px 0 80px;
+    }
+
+    .masthead {
+      position: relative;
+      overflow: hidden;
+      padding: 46px 44px;
+      margin-bottom: 34px;
+      border: 2px solid #D78768;
+      border-radius: 30px;
+      background:
+        linear-gradient(135deg, rgba(255,245,235,.96), rgba(255,231,219,.92)),
+        #FFF2E8;
+      box-shadow: var(--shadow);
+    }
+
+    .masthead::after {
+      content: "";
+      position: absolute;
+      width: 230px;
+      height: 230px;
+      right: -64px;
+      top: -88px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(166,61,64,.22), rgba(192,100,59,.08));
+    }
+
+    .date {
+      margin: 0 0 8px;
+      color: #8D4A38;
+      font-size: clamp(1rem, 2.1vw, 1.28rem);
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .masthead h1 {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      color: #8E2E32;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.5rem, 7vw, 5.4rem);
+      line-height: 1.04;
+      letter-spacing: -.035em;
+    }
+
+    .masthead .zh-title {
+      position: relative;
+      z-index: 1;
+      margin: 14px 0 0;
+      color: #4E2C23;
+      font-size: clamp(1.3rem, 3.5vw, 2rem);
+      font-weight: 900;
+      letter-spacing: .08em;
+    }
+
+    .section-block {
+      margin: 30px 0;
+      padding: 26px;
+      border: 2px solid var(--border);
+      border-radius: 28px;
+      background: color-mix(in srgb, var(--card-bg) 76%, white);
+      box-shadow: var(--shadow);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 0 4px 18px;
+      border-bottom: 3px solid var(--accent);
+      margin-bottom: 22px;
+    }
+
+    .section-en {
+      color: var(--accent);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5vw, 3.15rem);
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .section-zh {
+      color: #50362D;
+      font-size: clamp(1.12rem, 2.4vw, 1.45rem);
+      font-weight: 900;
+      letter-spacing: .08em;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .title-card {
+      min-height: 150px;
+      padding: 23px 24px;
+      border: 1.5px solid var(--border);
+      border-left: 8px solid var(--accent);
+      border-radius: 20px;
+      background: rgba(255,255,255,.78);
+      box-shadow: 0 7px 18px rgba(70, 40, 25, .07);
+    }
+
+    .title-card h3 {
+      margin: 0;
+      color: #2F1A14;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.28rem, 2.4vw, 1.67rem);
+      line-height: 1.35;
+      letter-spacing: -.012em;
+    }
+
+    .title-card p {
+      margin: 13px 0 0;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      color: var(--accent);
+      font-size: clamp(1.08rem, 2.1vw, 1.3rem);
+      font-weight: 800;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: min(100% - 20px, 1120px);
+        padding-top: 20px;
+      }
+      .masthead {
+        padding: 34px 24px;
+        border-radius: 24px;
+      }
+      .section-block {
+        padding: 20px 15px;
+        border-radius: 22px;
+      }
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+      .title-card {
+        min-height: 0;
+      }
+    }
+
+    @media print {
+      body { background: #FFF8F0; }
+      .page { width: 100%; padding: 0; }
+      .masthead, .section-block, .title-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  
+    html { scroll-behavior: auto; }
+    .masthead::after { pointer-events: none; }
+    .section-heading { margin-top: 0; }
+    .date[lang="zh-Hant"] { letter-spacing: .02em; margin-top: 10px; }
+    .section-block { scroll-margin-top: 16px; }
+    .title-card { overflow-wrap: anywhere; }
+    .title-card p { font-size: clamp(1.18rem, 2.2vw, 1.36rem); line-height: 1.65; }
+    .reading-time { display: block; margin-top: 12px; color: var(--muted); font-size: 1rem; }
+    .contents {
+      padding: 24px;
+      border: 1px solid #e8b49a;
+      border-radius: 22px;
+      background: #fffbf6;
+    }
+    .contents h2 { margin: 0 0 12px; color: #74352c; font-size: 1.45rem; }
+    .contents ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .contents a {
+      display: inline-block;
+      min-height: 44px;
+      padding: 8px 12px;
+      border: 1px solid #e9bca7;
+      border-radius: 12px;
+      background: #fff2e6;
+      color: #78352d;
+      font-weight: 700;
+      text-underline-offset: .18em;
+    }
+    a:focus-visible { outline: 3px solid #78352d; outline-offset: 3px; }
+    .return { display: block; margin-top: 14px; color: #78352d; text-align: right; }
+    @media print { .section-block { break-inside: auto; } .return { display: none; } }
+</style>
+</head>
+<body>
+<main class="page" id="top">
+  <header class="masthead">
+    <p class="date" lang="en">December 19th 2026 · Christmas double issue</p>
+    <h1 lang="en">The Economist</h1>
+    <p class="zh-title">聖誕雙刊 · 文章目錄中英對照</p>
+    <p class="date" lang="zh-Hant">2026 年 12 月 19 日</p>
+  </header>
+  <nav class="contents" aria-labelledby="contents-title">
+    <h2 id="contents-title">欄目索引</h2>
+    <ul>
+      <li><a href="#section-1">本週世界大事</a></li>
+      <li><a href="#section-2">前瞻特刊</a></li>
+      <li><a href="#section-3">社論</a></li>
+      <li><a href="#section-4">讀者來信</a></li>
+      <li><a href="#section-5">亞洲</a></li>
+      <li><a href="#section-6">中國</a></li>
+      <li><a href="#section-7">美國</a></li>
+      <li><a href="#section-8">美洲</a></li>
+      <li><a href="#section-9">中東與非洲</a></li>
+      <li><a href="#section-10">歐洲</a></li>
+      <li><a href="#section-11">英國</a></li>
+      <li><a href="#section-12">聖誕特輯</a></li>
+      <li><a href="#section-13">國際</a></li>
+      <li><a href="#section-14">商業</a></li>
+      <li><a href="#section-15">金融與經濟</a></li>
+      <li><a href="#section-16">科學與科技</a></li>
+      <li><a href="#section-17">文化</a></li>
+      <li><a href="#section-18">經濟與金融指標</a></li>
+    </ul>
+  </nav>
+
+  <section class="section-block" id="section-1" aria-labelledby="heading-1"
+    style="--accent:#923938; --card-bg:#fff1eb; --border:#ecb29d">
+    <h2 class="section-heading" id="heading-1">
+      <span class="section-en" lang="en">The world this week</span>
+      <span class="section-zh">本週世界大事</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">The world this year 2026</h3>
+        <p>2026 年全球大事回顧</p>
+        <span class="reading-time">閱讀約 12 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Cartoon: Putin continues to challenge reality</h3>
+        <p>漫畫：普丁繼續挑戰現實</p>
+        <span class="reading-time">閱讀約 1 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-2" aria-labelledby="heading-2"
+    style="--accent:#93451e; --card-bg:#fff3e3; --border:#efc18b">
+    <h2 class="section-heading" id="heading-2">
+      <span class="section-en" lang="en">The World Ahead</span>
+      <span class="section-zh">前瞻特刊</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">The World Ahead 2027</h3>
+        <p>2027 世界前瞻</p>
+        <span class="reading-time">閱讀約 1 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-3" aria-labelledby="heading-3"
+    style="--accent:#8b5235; --card-bg:#fff5e8; --border:#e4bea0">
+    <h2 class="section-heading" id="heading-3">
+      <span class="section-en" lang="en">Leaders</span>
+      <span class="section-zh">社論</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">Are we ready for a world without work?</h3>
+        <p>我們準備好迎接一個不用工作的世界了嗎？</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">A rare chance to rescue Haiti from rule by gangsters</h3>
+        <p>讓海地擺脫幫派統治的難得機會</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The Economist’s Country of the Year for 2026</h3>
+        <p>《經濟學人》2026 年度國家</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Donald Trump’s schools scheme involves lots of cash, little thought</h3>
+        <p>川普的教育方案砸下大錢，卻欠缺深思</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Dog owners want to ban fireworks. Maybe it’s time to ban dogs?</h3>
+        <p>狗主人想禁放煙火，或許該禁的是狗？</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-4" aria-labelledby="heading-4"
+    style="--accent:#963f57; --card-bg:#fff0f2; --border:#e8b0bc">
+    <h2 class="section-heading" id="heading-4">
+      <span class="section-en" lang="en">Letters</span>
+      <span class="section-zh">讀者來信</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">What are the core principles of international humanitarian law?</h3>
+        <p>國際人道法的核心原則是什麼？</p>
+        <span class="reading-time">閱讀約 8 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-5" aria-labelledby="heading-5"
+    style="--accent:#765020; --card-bg:#fff7e4; --border:#e6c987">
+    <h2 class="section-heading" id="heading-5">
+      <span class="section-en" lang="en">Asia</span>
+      <span class="section-zh">亞洲</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">How Taiwan built a submarine from scratch</h3>
+        <p>台灣如何從零開始打造潛艦</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Will Sheikh Hasina return to Bangladesh?</h3>
+        <p>謝赫・哈西娜會重返孟加拉嗎？</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Japan’s prime minister produces a feeble defence budget</h3>
+        <p>日本首相端出一份力道不足的國防預算</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">India is embarrassing itself with its approach to Pakistan</h3>
+        <p>印度對巴基斯坦的做法讓自己難堪</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-6" aria-labelledby="heading-6"
+    style="--accent:#8b4741; --card-bg:#fff1ea; --border:#e6b3a5">
+    <h2 class="section-heading" id="heading-6">
+      <span class="section-en" lang="en">China</span>
+      <span class="section-zh">中國</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">Despite high-tech successes, China’s economy will struggle in 2027</h3>
+        <p>儘管高科技有成，中國經濟在 2027 年仍將面臨挑戰</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Everyone’s a star in China’s Hollywood</h3>
+        <p>在中國的好萊塢，人人都是明星</p>
+        <span class="reading-time">閱讀約 2 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-7" aria-labelledby="heading-7"
+    style="--accent:#923938; --card-bg:#fff1eb; --border:#ecb29d">
+    <h2 class="section-heading" id="heading-7">
+      <span class="section-en" lang="en">United States</span>
+      <span class="section-zh">美國</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">Why some Democrats don’t want Donald Trump’s education money</h3>
+        <p>為什麼有些民主黨人不願接受川普的教育經費？</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">A series of sordid scandals discredits American sports betting</h3>
+        <p>一連串不堪的醜聞重創美國運動博彩的聲譽</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">How the Big Apple came to loathe Big Tech</h3>
+        <p>紐約為什麼開始厭惡科技巨頭？</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">What newcomers to Congress can learn from their predecessors</h3>
+        <p>國會新科議員能向前輩學到什麼？</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-8" aria-labelledby="heading-8"
+    style="--accent:#93451e; --card-bg:#fff3e3; --border:#efc18b">
+    <h2 class="section-heading" id="heading-8">
+      <span class="section-en" lang="en">The Americas</span>
+      <span class="section-zh">美洲</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">Seven days on Haiti’s gang-riddled streets</h3>
+        <p>在海地幫派橫行的街頭度過七天</p>
+        <span class="reading-time">閱讀約 9 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-9" aria-labelledby="heading-9"
+    style="--accent:#8b5235; --card-bg:#fff5e8; --border:#e4bea0">
+    <h2 class="section-heading" id="heading-9">
+      <span class="section-en" lang="en">Middle East &amp; Africa</span>
+      <span class="section-zh">中東與非洲</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">Binyamin Netanyahu divided and diminished his country</h3>
+        <p>納坦雅胡讓以色列更加分裂，也更加弱小</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Why Muhammad bin Salman is keeping his head down</h3>
+        <p>沙烏地王儲穆罕默德・賓・沙爾曼為何保持低調？</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Does Johannesburg’s new mayor have a plan for the city?</h3>
+        <p>約翰尼斯堡新市長有治理城市的計畫嗎？</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Nigeria’s election preparation is a shambles</h3>
+        <p>奈及利亞的選舉籌備一團亂</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-10" aria-labelledby="heading-10"
+    style="--accent:#963f57; --card-bg:#fff0f2; --border:#e8b0bc">
+    <h2 class="section-heading" id="heading-10">
+      <span class="section-en" lang="en">Europe</span>
+      <span class="section-zh">歐洲</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">David Lisnard’s surge is upending France’s presidential race</h3>
+        <p>大衛・利斯納爾聲勢大漲，打亂法國總統選戰</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The EU risks creating a protectionist bureaucratic monster</h3>
+        <p>歐盟恐打造出一頭保護主義的官僚巨獸</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Europe dreams of forcing China to compromise on trade</h3>
+        <p>歐洲盼迫使中國在貿易上讓步</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Sabotage or no, the explosion in Serbia is all about Russia</h3>
+        <p>無論是不是蓄意破壞，塞爾維亞的爆炸都與俄羅斯密切相關</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">A French dessert is a study of innovation—done the European way</h3>
+        <p>一道法式甜點，揭示歐洲的創新之道</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-11" aria-labelledby="heading-11"
+    style="--accent:#765020; --card-bg:#fff7e4; --border:#e6c987">
+    <h2 class="section-heading" id="heading-11">
+      <span class="section-en" lang="en">Britain</span>
+      <span class="section-zh">英國</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">Will there be blackouts in Britain this winter?</h3>
+        <p>英國今年冬天會停電嗎？</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">How Italian panettone became a British Christmas staple</h3>
+        <p>義大利水果麵包如何成為英國聖誕節的必備點心</p>
+        <span class="reading-time">閱讀約 2 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Britain, inventor of the licence fee, abandons it to fund the BBC</h3>
+        <p>開創收視執照費制度的英國，將放棄以此資助 BBC</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Andy Burnham’s ten-year plan is a damp squib</h3>
+        <p>安迪・伯納姆的十年計畫雷聲大雨點小</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The great British butcher bifurcation</h3>
+        <p>英國肉舖走向兩極</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-12" aria-labelledby="heading-12"
+    style="--accent:#8b4741; --card-bg:#fff1ea; --border:#e6b3a5">
+    <h2 class="section-heading" id="heading-12">
+      <span class="section-en" lang="en">Christmas Specials</span>
+      <span class="section-zh">聖誕特輯</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">If AI takes all the jobs, what will people do all day?</h3>
+        <p>如果 AI 取代所有工作，人們整天要做什麼？</p>
+        <span class="reading-time">閱讀約 9 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">On a winter’s night 100 years ago, Agatha Christie vanished. Why?</h3>
+        <p>一百年前的冬夜，阿嘉莎・克莉絲蒂為何失蹤？</p>
+        <span class="reading-time">閱讀約 12 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">What a chimp war reveals about humans</h3>
+        <p>黑猩猩的戰爭揭示了哪些人性？</p>
+        <span class="reading-time">閱讀約 11 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Why there are so many miraculous comebacks in basketball</h3>
+        <p>為什麼籃球比賽常出現不可思議的大逆轉？</p>
+        <span class="reading-time">閱讀約 7 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The man who saved savers over $570bn</h3>
+        <p>替投資人省下逾 5,700 億美元的人</p>
+        <span class="reading-time">閱讀約 8 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The biggest chunk of life on the planet—and the least understood</h3>
+        <p>地球上數量最龐大、卻最鮮為人知的生物群</p>
+        <span class="reading-time">閱讀約 11 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The rocky geopolitics of Himalayan pink salt</h3>
+        <p>喜馬拉雅粉紅鹽背後的地緣政治角力</p>
+        <span class="reading-time">閱讀約 11 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The coaches who help you decide whether to have kids</h3>
+        <p>幫你決定要不要生小孩的教練</p>
+        <span class="reading-time">閱讀約 10 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The world’s largest wine cellar is not where you’d expect</h3>
+        <p>全球最大的葡萄酒窖，所在之處出乎意料</p>
+        <span class="reading-time">閱讀約 7 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">What the changing world of porn reveals about shame</h3>
+        <p>色情產業的變遷揭示了什麼樣的羞恥觀？</p>
+        <span class="reading-time">閱讀約 8 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The little Amish town where pop stars get their acts together</h3>
+        <p>流行巨星在這座阿米什小鎮籌備演出</p>
+        <span class="reading-time">閱讀約 10 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The significance of 19th-century postal scams</h3>
+        <p>十九世紀郵政騙局有何意義？</p>
+        <span class="reading-time">閱讀約 7 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">A tech multimillionaire’s audacious plan to save a tropical African island</h3>
+        <p>一位科技富豪拯救非洲熱帶小島的大膽計畫</p>
+        <span class="reading-time">閱讀約 12 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The sweaty business of saunas is booming</h3>
+        <p>讓人大汗淋漓的三溫暖生意正在蓬勃發展</p>
+        <span class="reading-time">閱讀約 7 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Reading Kafka in Kabul</h3>
+        <p>在喀布爾讀卡夫卡</p>
+        <span class="reading-time">閱讀約 13 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">A walk to Tyburn reveals how cruel and irrational London once was</h3>
+        <p>走一趟泰伯恩，看看昔日倫敦有多殘酷、多不理性</p>
+        <span class="reading-time">閱讀約 10 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Why eating reindeer could help save the planet</h3>
+        <p>為什麼吃馴鹿肉可能有助於保護地球？</p>
+        <span class="reading-time">閱讀約 9 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Am AI the Asshole?</h3>
+        <p>問 AI：是我太混帳嗎？</p>
+        <span class="reading-time">閱讀約 7 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">As the history of Hong Kong shows, free trade has never been easy</h3>
+        <p>香港的歷史顯示，自由貿易從來都不容易</p>
+        <span class="reading-time">閱讀約 11 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">How ordinary Chinese seek refuge in the past</h3>
+        <p>中國老百姓如何在往日歲月中尋求慰藉</p>
+        <span class="reading-time">閱讀約 10 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">What professional and amateur astronomers can learn from the night sky</h3>
+        <p>專業與業餘天文觀測者能從夜空學到什麼？</p>
+        <span class="reading-time">閱讀約 9 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">A pair of famous off-gridders lived 150 years apart</h3>
+        <p>兩位知名的離網生活者，相隔一百五十年</p>
+        <span class="reading-time">閱讀約 8 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Forget the legions. It was concrete that made the Roman empire</h3>
+        <p>打造羅馬帝國的功臣是混凝土，羅馬軍團得靠邊站</p>
+        <span class="reading-time">閱讀約 11 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">How 100 years of flying has changed the world</h3>
+        <p>一百年的飛行如何改變世界</p>
+        <span class="reading-time">閱讀約 11 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">What baseball reveals about Japan, South Korea and Taiwan</h3>
+        <p>從棒球看日本、南韓與台灣</p>
+        <span class="reading-time">閱讀約 7 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The Economist’s Christmas puzzles</h3>
+        <p>《經濟學人》聖誕益智題</p>
+        <span class="reading-time">閱讀約 1 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-13" aria-labelledby="heading-13"
+    style="--accent:#923938; --card-bg:#fff1eb; --border:#ecb29d">
+    <h2 class="section-heading" id="heading-13">
+      <span class="section-en" lang="en">International</span>
+      <span class="section-zh">國際</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">Our country of the year is always one that did better than expected</h3>
+        <p>我們選出的年度國家，總是表現超出預期</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The big mouths of Donald Trump and Vladimir Putin</h3>
+        <p>川普和普丁這兩張大嘴巴</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-14" aria-labelledby="heading-14"
+    style="--accent:#93451e; --card-bg:#fff3e3; --border:#efc18b">
+    <h2 class="section-heading" id="heading-14">
+      <span class="section-en" lang="en">Business</span>
+      <span class="section-zh">商業</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">Disney World and the paradox at the heart of America’s economy</h3>
+        <p>迪士尼世界與美國經濟的核心矛盾</p>
+        <span class="reading-time">閱讀約 7 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The era of internet anonymity is over</h3>
+        <p>網路匿名的時代結束了</p>
+        <span class="reading-time">閱讀約 6 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Lindt needs a new boss and a new board</h3>
+        <p>瑞士蓮需要換執行長，也需要換董事會</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Is Oracle betting the house on OpenAI?</h3>
+        <p>甲骨文是否把整家公司都押在 OpenAI 身上？</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">The ultimate team-bonding disaster</h3>
+        <p>最慘烈的一場團隊凝聚活動</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Why nobody wants luxury stocks this Christmas</h3>
+        <p>為什麼今年聖誕節沒人想買精品股？</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-15" aria-labelledby="heading-15"
+    style="--accent:#8b5235; --card-bg:#fff5e8; --border:#e4bea0">
+    <h2 class="section-heading" id="heading-15">
+      <span class="section-en" lang="en">Finance &amp; economics</span>
+      <span class="section-zh">金融與經濟</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">European banks lack continental scale. Can they bulk up?</h3>
+        <p>歐洲銀行缺乏橫跨歐洲的規模，能做大嗎？</p>
+        <span class="reading-time">閱讀約 6 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">How the Grinch stole China’s consumer spending</h3>
+        <p>格林奇如何偷走中國的消費支出</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Europe’s banks measure up to America’s better than you might think</h3>
+        <p>歐洲銀行與美國銀行相比，表現比你想像得好</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">Indians are borrowing against their family gold</h3>
+        <p>印度人正拿家中的黃金做抵押借款</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">AI will redraw the boundaries of companies</h3>
+        <p>AI 將重新劃定企業的邊界</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-16" aria-labelledby="heading-16"
+    style="--accent:#963f57; --card-bg:#fff0f2; --border:#e8b0bc">
+    <h2 class="section-heading" id="heading-16">
+      <span class="section-en" lang="en">Science &amp; technology</span>
+      <span class="section-zh">科學與科技</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">When will AI start improving itself recursively?</h3>
+        <p>AI 何時會開始反覆自我改進？</p>
+        <span class="reading-time">閱讀約 6 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">BepiColombo will uncover the mysteries of Mercury</h3>
+        <p>貝皮可倫坡號將揭開水星的謎團</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">A newly discovered material superconducts at a record-breaking 0°C</h3>
+        <p>新發現的材料在破紀錄的攝氏零度呈現超導性</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">How long should you leave food on the table?</h3>
+        <p>食物在餐桌上可以放多久？</p>
+        <span class="reading-time">閱讀約 3 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-17" aria-labelledby="heading-17"
+    style="--accent:#765020; --card-bg:#fff7e4; --border:#e6c987">
+    <h2 class="section-heading" id="heading-17">
+      <span class="section-en" lang="en">Culture</span>
+      <span class="section-zh">文化</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">The war on fireworks</h3>
+        <p>煙火之戰</p>
+        <span class="reading-time">閱讀約 5 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">What the biggest and newest Guggenheim reveals</h3>
+        <p>迄今規模最大、最新的古根漢美術館揭示了什麼？</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+      <article class="title-card">
+        <h3 lang="en">What really goes into a Christmas cracker?</h3>
+        <p>聖誕拉炮裡究竟裝了什麼？</p>
+        <span class="reading-time">閱讀約 4 分鐘</span>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+
+  <section class="section-block" id="section-18" aria-labelledby="heading-18"
+    style="--accent:#8b4741; --card-bg:#fff1ea; --border:#e6b3a5">
+    <h2 class="section-heading" id="heading-18">
+      <span class="section-en" lang="en">Economic &amp; financial indicators</span>
+      <span class="section-zh">經濟與金融指標</span>
+    </h2>
+    <div class="card-grid">
+      <article class="title-card">
+        <h3 lang="en">Economic data, commodities and markets</h3>
+        <p>經濟數據、大宗商品與金融市場</p>
+      </article>
+    </div>
+    <a class="return" href="#contents-title">回欄目索引</a>
+  </section>
+</main>
+</body>
+</html>
